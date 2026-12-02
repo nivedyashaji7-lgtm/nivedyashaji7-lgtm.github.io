@@ -223,3 +223,72 @@ nav a:hover {
         grid-template-columns: 1fr;
     }
 }
+
+#skills {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 40px 60px;
+    background-color: #06122b;
+    border: 1px solid rgba(255, 176, 32, 0.3);
+    border-radius: 20px;
+}
+
+#skills h2 {
+    color: #ffb020;
+    font-size: 26px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+.skill-group {
+    margin-bottom: 25px;
+}
+
+.skill-group h3 {
+    font-size: 16px;
+    color: #9fb3d9;
+    margin-bottom: 10px;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-tags span {
+    padding: 8px 18px;
+    border: 1px solid #ffb020;
+    border-radius: 25px;
+    font-size: 14px;
+}
+
+@media (max-width: 700px) {
+    #skills {
+        margin: 20px;
+        padding: 30px 25px;
+    }
+}
+
+nav a.cv-btn {
+    padding: 10px 22px;
+    background-color: #ffb020;
+    color: #0a1a3a;
+    font-weight: bold;
+    border-radius: 25px;
+}
+
+nav a.cv-btn:hover {
+    background-color: #ffffff;
+    color: #0a1a3a;
+}
+
+@media (max-width: 700px) {
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px 0;
+    }
+}
